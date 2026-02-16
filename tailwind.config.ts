@@ -11,22 +11,22 @@ const config: Config = {
       keyframes: {
         typing: {
           from: {
-            width: "0"
+            width: "0",
           },
           to: {
-            width: "8ch"
-          }
+            width: "9ch",
+          },
         },
         blink: {
           "50%": {
-            borderColor: "transparent"
-          }
-        }
+            borderColor: "transparent",
+          },
+        },
       },
       animation: {
-        typing: "typing 2s steps(8) forwards",
-        blink: "blink .7s step-end infinite"
-      }
+        typing: "typing 3s steps(8) forwards",
+        blink: "blink .7s step-end infinite",
+      },
     },
   },
   plugins: [],
