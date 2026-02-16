@@ -2,7 +2,8 @@ export const SocialIcons = () => {
   return (
     <div className="w-full h-auto py-8 flex items-center justify-center gap-4 flex-wrap">
       <a
-        href="javascript:;"
+        href="https://www.linkedin.com/in/stefan-lutterotti"
+        target="_blank"
         className="p-2 rounded-full flex items-center border border-white/20 justify-center transition-all duration-500 hover:bg-white/30 bg-white/10 backdrop-blur-md shadow-lg"
       >
         <svg
@@ -19,7 +20,8 @@ export const SocialIcons = () => {
         </svg>
       </a>
       <a
-        href="javascript:;"
+        href="https://www.youtube.com/@luettesMusic"
+        target="_blank"
         className="p-2 rounded-full flex items-center border border-white/20 justify-center transition-all duration-500 hover:bg-white/30 bg-white/10 backdrop-blur-md shadow-lg"
       >
         <svg
@@ -38,7 +40,8 @@ export const SocialIcons = () => {
         </svg>
       </a>
       <a
-        href="javascript:;"
+        href="https://github.com/lutterotti"
+        target="_blank"
         className="p-2 rounded-full flex items-center border border-white/20 justify-center transition-all duration-500 hover:bg-white/30 bg-white/10 backdrop-blur-md shadow-lg"
       >
         <svg
