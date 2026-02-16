@@ -11,7 +11,7 @@
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
   --animate-typewriter:
-    typing 3s steps(9) forwards, blink 0.8s step-end infinite;
+    typing 2s steps(9) forwards, blink 0.8s step-end infinite;
   --animate-flicker: flicker 0.12s infinite;
 }
 

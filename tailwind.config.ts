@@ -24,7 +24,7 @@ const config: Config = {
         },
       },
       animation: {
-        typing: "typing 3s steps(8) forwards",
+        typing: "typing 2s steps(8) forwards",
         blink: "blink .7s step-end infinite",
       },
     },
