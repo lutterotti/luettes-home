@@ -12,6 +12,7 @@
   --font-mono: var(--font-geist-mono);
   --animate-typewriter:
     typing 3s steps(9) forwards, blink 0.8s step-end infinite;
+  --animate-flicker: flicker 0.12s infinite;
 }
 
 @keyframes typing {
@@ -26,6 +27,61 @@
 @keyframes blink {
   50% {
     border-color: transparent;
+  }
+}
+
+@keyframes flicker {
+  0%,
+  100% {
+    opacity: 0.9;
+  }
+  5% {
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  15% {
+    opacity: 0.2;
+  }
+  20% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 0.1;
+  }
+  30% {
+    opacity: 0.9;
+  }
+  35% {
+    opacity: 0;
+  }
+  40% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 0;
+  }
+  55% {
+    opacity: 1;
+  }
+  60% {
+    opacity: 0.3;
+  }
+  70% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 0;
+  }
+  80% {
+    opacity: 0.9;
+  }
+  85% {
+    opacity: 0.1;
+  }
+  90% {
+    opacity: 1;
   }
 }
 
