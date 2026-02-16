@@ -1,6 +1,6 @@
 export const SocialIcons = () => {
   return (
-    <div className="w-full h-auto py-8 flex items-center justify-center gap-2 flex-wrap">
+    <div className="w-full h-auto py-8 flex items-center justify-center gap-4 flex-wrap">
       <a
         href="javascript:;"
         className="p-2 rounded-full flex items-center border border-white/20 justify-center transition-all duration-500 hover:bg-white/30 bg-white/10 backdrop-blur-md shadow-lg"
